@@ -1,0 +1,44 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity3D generated meta files
+*.pidb
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb.meta
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# Visual Studio
+.vs/
+*.csproj
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Trained model binaries (large, can be retrained)
+*.onnx
+
+# Simulation logs (regeneratable)
+simulation_log.txt
+full_decision_log.csv
+results/DefaultRun/
+
+# ML-Agents timer files
+Assets/ML-Agents/
+
+# Not project code
+get-pip.py

@@ -1,0 +1,29 @@
+{
+    "Brain": {
+        "checkpoints": [
+            {
+                "steps": 448,
+                "file_path": "results\\MARL\\Brain\\Brain-448.onnx",
+                "reward": null,
+                "creation_time": 1752339417.7484093,
+                "auxillary_file_paths": [
+                    "results\\MARL\\Brain\\Brain-448.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 448,
+            "file_path": "results\\MARL\\Brain.onnx",
+            "reward": null,
+            "creation_time": 1752339417.7484093,
+            "auxillary_file_paths": [
+                "results\\MARL\\Brain\\Brain-448.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "2.4.1+cpu"
+    }
+}
